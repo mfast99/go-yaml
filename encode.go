@@ -12,11 +12,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/goccy/go-yaml/ast"
-	"github.com/goccy/go-yaml/internal/errors"
-	"github.com/goccy/go-yaml/parser"
-	"github.com/goccy/go-yaml/printer"
-	"github.com/goccy/go-yaml/token"
+	"github.com/mfast99/go-yaml/ast"
+	"github.com/mfast99/go-yaml/internal/errors"
+	"github.com/mfast99/go-yaml/parser"
+	"github.com/mfast99/go-yaml/printer"
+	"github.com/mfast99/go-yaml/token"
 )
 
 const (

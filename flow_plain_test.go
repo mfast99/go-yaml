@@ -3,7 +3,7 @@ package yaml_test
 import (
 	"testing"
 
-	"github.com/goccy/go-yaml"
+	"github.com/mfast99/go-yaml"
 )
 
 func TestFlowPlainScalarContinuation(t *testing.T) {

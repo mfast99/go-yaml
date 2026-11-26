@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"reflect"
 
-	"github.com/goccy/go-yaml/ast"
-	"github.com/goccy/go-yaml/printer"
-	"github.com/goccy/go-yaml/token"
+	"github.com/mfast99/go-yaml/ast"
+	"github.com/mfast99/go-yaml/printer"
+	"github.com/mfast99/go-yaml/token"
 )
 
 var (

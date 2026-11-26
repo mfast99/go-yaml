@@ -52,7 +52,7 @@ formatters:
       sections:
         - standard
         - default
-        - prefix(github.com/goccy/go-yaml)
+        - prefix(github.com/mfast99/go-yaml)
         - blank
         - dot
     gofmt:

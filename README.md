@@ -1,5 +1,25 @@
 # YAML support for the Go language
 
+> [!NOTE]
+> **This is a fork, branch `concourse-lint`.** It is
+> [goccy/go-yaml](https://github.com/goccy/go-yaml) at `edee2f9` (after
+> v1.19.2) plus the fixes of these open upstream pull requests, which
+> [concourse-lint](https://github.com/mfast99/concourse-lint) needs:
+> [#949](https://github.com/goccy/go-yaml/pull/949),
+> [#941](https://github.com/goccy/go-yaml/pull/941),
+> [#942](https://github.com/goccy/go-yaml/pull/942),
+> [#953](https://github.com/goccy/go-yaml/pull/953),
+> [#955](https://github.com/goccy/go-yaml/pull/955),
+> [#975](https://github.com/goccy/go-yaml/pull/975),
+> [#988](https://github.com/goccy/go-yaml/pull/988),
+> [#996](https://github.com/goccy/go-yaml/pull/996),
+> [#999](https://github.com/goccy/go-yaml/pull/999) and
+> [#907](https://github.com/goccy/go-yaml/pull/907).
+> The module path is `github.com/mfast99/go-yaml`, so that `go install`
+> works without a `replace`. Nothing else is changed. Once goccy releases
+> these fixes, concourse-lint goes back to goccy/go-yaml; please use
+> goccy/go-yaml directly.
+
 [![PkgGoDev](https://pkg.go.dev/badge/github.com/goccy/go-yaml)](https://pkg.go.dev/github.com/goccy/go-yaml)
 ![Go](https://github.com/goccy/go-yaml/workflows/Go/badge.svg)
 [![codecov](https://codecov.io/gh/goccy/go-yaml/branch/master/graph/badge.svg)](https://codecov.io/gh/goccy/go-yaml)

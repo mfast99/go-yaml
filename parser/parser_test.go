@@ -8,11 +8,11 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goccy/go-yaml"
-	"github.com/goccy/go-yaml/ast"
-	"github.com/goccy/go-yaml/lexer"
-	"github.com/goccy/go-yaml/parser"
-	"github.com/goccy/go-yaml/token"
+	"github.com/mfast99/go-yaml"
+	"github.com/mfast99/go-yaml/ast"
+	"github.com/mfast99/go-yaml/lexer"
+	"github.com/mfast99/go-yaml/parser"
+	"github.com/mfast99/go-yaml/token"
 )
 
 func TestParser(t *testing.T) {

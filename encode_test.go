@@ -14,9 +14,9 @@ import (
 	"time"
 	"unsafe"
 
-	"github.com/goccy/go-yaml"
-	"github.com/goccy/go-yaml/ast"
-	"github.com/goccy/go-yaml/parser"
+	"github.com/mfast99/go-yaml"
+	"github.com/mfast99/go-yaml/ast"
+	"github.com/mfast99/go-yaml/parser"
 )
 
 var zero = 0

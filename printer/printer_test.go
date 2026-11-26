@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/goccy/go-yaml/lexer"
-	"github.com/goccy/go-yaml/printer"
+	"github.com/mfast99/go-yaml/lexer"
+	"github.com/mfast99/go-yaml/printer"
 )
 
 func Test_Printer(t *testing.T) {

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/goccy/go-yaml"
+	"github.com/mfast99/go-yaml"
 )
 
 func TestExplicitBlockIndentTrailingEmptyLines(t *testing.T) {

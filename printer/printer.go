@@ -5,8 +5,8 @@ import (
 	"math"
 	"strings"
 
-	"github.com/goccy/go-yaml/ast"
-	"github.com/goccy/go-yaml/token"
+	"github.com/mfast99/go-yaml/ast"
+	"github.com/mfast99/go-yaml/token"
 )
 
 // Property additional property set for each the token
